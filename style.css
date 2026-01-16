@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  background: #0b0b0f;
+  color: #ddd;
+  font-family: monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+#ui {
+  width: 480px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+canvas {
+  background: #111;
+  image-rendering: pixelated;
+}
